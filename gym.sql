@@ -241,8 +241,8 @@ INSERT INTO permissions (id, name) VALUES (182, 'delete');
 INSERT INTO cust_tables (id, name) VALUES (1, 'trainees');
 INSERT INTO cust_tables (id, name) VALUES (2, 'packages');
 INSERT INTO cust_tables (id, name) VALUES (3, 'services');
-INSERT INTO cust_tables (id, name) VALUES (3, 'services');
-INSERT INTO cust_tables (id, name) VALUES (3, 'services');
+INSERT INTO cust_tables (id, name) VALUES (4, 'services');
+INSERT INTO cust_tables (id, name) VALUES (5, 'services');
 
 
 select * from user_tables;
