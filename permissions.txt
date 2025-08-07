@@ -1,0 +1,5 @@
+name id
+insert 184
+update 83
+query 195
+delete 192
